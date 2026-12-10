@@ -1,0 +1,31 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Riglib
+#pragma once
+
+// InvenSense MPU-6000 / MPU-6050 Register Map (RM-MPU-6000A-00)
+#define GY521_SMPLRT_DIV 0x19
+#define GY521_CONFIG 0x1A
+#define GY521_GYRO_CONFIG 0x1B
+#define GY521_ACCEL_CONFIG 0x1C
+#define GY521_FIFO_EN 0x23
+#define GY521_INT_PIN_CFG 0x37
+#define GY521_INT_ENABLE 0x38
+#define GY521_INT_STATUS 0x3A
+#define GY521_ACCEL_XOUT_H 0x3B
+#define GY521_ACCEL_XOUT_L 0x3C
+#define GY521_ACCEL_YOUT_H 0x3D
+#define GY521_ACCEL_YOUT_L 0x3E
+#define GY521_ACCEL_ZOUT_H 0x3F
+#define GY521_ACCEL_ZOUT_L 0x40
+#define GY521_TEMP_OUT_H 0x41
+#define GY521_TEMP_OUT_L 0x42
+#define GY521_GYRO_XOUT_H 0x43
+#define GY521_GYRO_XOUT_L 0x44
+#define GY521_GYRO_YOUT_H 0x45
+#define GY521_GYRO_YOUT_L 0x46
+#define GY521_GYRO_ZOUT_H 0x47
+#define GY521_GYRO_ZOUT_L 0x48
+#define GY521_USER_CTRL 0x6A
+#define GY521_PWR_MGMT_1 0x6B
+#define GY521_PWR_MGMT_2 0x6C
+#define GY521_WHO_AM_I 0x75
