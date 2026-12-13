@@ -2,6 +2,9 @@
 
 [English](./README.md) | 简体中文
 
+> [!NOTE]
+> **关于本仓库与 Riglib 完整平台的说明**：本仓库仅开源 **38 套 MIT 协议 Arduino API 兼容外设驱动库**，并不代表 Riglib 局限于 Arduino 生态或纯行为级仿真。[**Riglib 在线电路仿真平台**](https://www.riglib.com/)底层运行**自研稀疏 LU SPICE（MNA，默认容差对齐 `ngspice`）模拟求解器**与 **5 大 CPU 架构、30 款指令/寄存器级主板**（AVR、STM32/RP2040/RP2350/UNO R4/MSPM0/micro:bit ARM Cortex-M、ESP32/S2/S3/ESP8266 Xtensa、ESP32-C/H 与 CH32V RISC-V、STC89C52/STC8H 51 单片机），涵盖 **260+ 物理耦合器件**、四通道示波器、8 通道 10 协议逻辑分析仪，并通过 ESP32 24 MHz 实板逻辑分析仪 20 项对照校准（`MCPWM` 死区 `≤ 3 ns`、`WS2812 < 3 ns`、`SPI 0.000%`、`I2S 0.00%`）。详见 [仿真引擎架构与硬件校准白皮书](https://www.riglib.com/docs/simulation-engine-architecture) 与 [免费在线电子计算器](https://www.riglib.com/tools)。
+
 本仓库开源了由 [**Riglib 在线电路仿真平台**](https://www.riglib.com/) 根据芯片官方 Datasheet 与公开协议标准独立编写的 **38 个轻量级、零 GPL/LGPL 传染、MIT 许可的 Arduino API 兼容 C++ 驱动库**（共约 15,587 行 C/C++ 代码）。
 
 所有库均支持 **AVR、STM32、ESP32 全系列、RP2040 / RP2350 与 Arduino Uno R4（RA4M1）**，既可直接编译烧录到**真实硬件开发板**，也可在 [Riglib 浏览器在线电路仿真器](https://www.riglib.com/) 中免安装实时运行。

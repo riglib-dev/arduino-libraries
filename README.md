@@ -2,6 +2,9 @@
 
 English | [简体中文](./README.zh-CN.md)
 
+> [!NOTE]
+> **About This Repository vs. the Full Riglib Platform**: This repository contains only our **38 open-source MIT Arduino-API C++ peripheral driver libraries**. The [**Riglib Online Circuit Simulator**](https://www.riglib.com/en) itself is a full **mixed-signal SPICE (sparse-LU MNA aligned with `ngspice` defaults) + multi-architecture register-level MCU platform** supporting **30 boards across 5 CPU architectures** (AVR, STM32/RP2040/RP2350/RA4M1/MSPM0/micro:bit ARM Cortex-M, ESP32/S2/S3/ESP8266 Xtensa, ESP32-C/H & WCH CH32V RISC-V, and 8051/STC8H), **260+ components**, 4-channel oscilloscope, 8-channel 10-protocol logic analyzer, and 20-case 24 MHz real-silicon ESP32 hardware calibration (`MCPWM <= 3 ns`, `WS2812 < 3 ns`, `SPI 0.000%`, `I2S 0.00%`). Read the [Engine Architecture & Hardware Calibration Whitepaper](https://www.riglib.com/en/docs/simulation-engine-architecture) or try the [Free Electronics Calculators](https://www.riglib.com/en/tools).
+
 A collection of **38 lightweight, clean-room MIT-licensed Arduino-API-compatible C++ libraries** (~15,587 lines of C/C++), written independently from official chip datasheets and protocol specifications by [**Riglib**](https://www.riglib.com/en).
 
 Every library compiles cleanly across **AVR, STM32, ESP32, RP2040 / RP2350, and Renesas RA4M1**, runs on **both physical hardware and the [Riglib Online Circuit Simulator](https://www.riglib.com/en)**, and carries **zero GPL / LGPL copyleft obligations**.
