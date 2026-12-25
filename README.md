@@ -3,7 +3,9 @@
 English | [简体中文](./README.zh-CN.md)
 
 > [!NOTE]
-> **About This Repository vs. the Full Riglib Platform**: This repository contains only our **38 open-source MIT Arduino-API C++ peripheral driver libraries**. The [**Riglib Online Circuit Simulator**](https://www.riglib.com/en) itself is a full **mixed-signal SPICE (sparse-LU MNA aligned with `ngspice` defaults) + multi-architecture register-level MCU platform** supporting **30 boards across 5 CPU architectures** (AVR, STM32/RP2040/RP2350/RA4M1/MSPM0/micro:bit ARM Cortex-M, ESP32/S2/S3/ESP8266 Xtensa, ESP32-C/H & WCH CH32V RISC-V, and 8051/STC8H), **260+ components**, 4-channel oscilloscope, 8-channel 10-protocol logic analyzer, and **cross-architecture 24 MHz real-silicon calibration across 16 physical chips / 271 cases** (AVR, STM32, RP2040/RP2350, ESP32/S2/S3/C3/C6/H2, and STC89C52RC). Read the [Engine Architecture & Hardware Calibration Whitepaper](https://www.riglib.com/en/docs/simulation-engine-architecture) or try the [Free Electronics Calculators](https://www.riglib.com/en/tools).
+> **About This Repository vs. the Full Riglib Platform**: This repository contains only our **38 open-source MIT Arduino-API C++ peripheral driver libraries**. The [**Riglib Online Circuit Simulator**](https://www.riglib.com/en) itself is a full **mixed-signal SPICE (sparse-LU MNA aligned with `ngspice` defaults) + multi-architecture register-level MCU platform** supporting **31 boards across 5 CPU architectures** (AVR, STM32 F1/F4 & 480 MHz STM32H743 / RP2040 / RP2350 / RA4M1 / MSPM0 / micro:bit ARM Cortex-M, ESP32/S2/S3/ESP8266 Xtensa, ESP32-C/H & WCH CH32V RISC-V, and 8051/STC8H), **390+ components**, **600+ live public circuits**, 9 bench instruments (4-channel oscilloscope, 8-channel 10-protocol logic analyzer, SG5000 surge source, DL3021 electronic load, DP831A triple supply), and **cross-architecture 24 MHz real-silicon calibration across 25 physical boards / 429 cases**. Read the [Engine Architecture & Hardware Calibration Whitepaper](https://www.riglib.com/en/docs/simulation-engine-architecture), browse our [15 Online Simulators](https://www.riglib.com/en/simulators), [12 Interactive Pinout & Reference Guides](https://www.riglib.com/en/reference), [18 Free Electronics Calculators](https://www.riglib.com/en/tools), or check out our companion [**`mcu-circuit-examples`**](https://github.com/riglib-dev/mcu-circuit-examples) repository (27 ready-to-run 8051/STM32/ESP32/Arduino/Pico projects).
+>
+> **中文说明**：本仓库开源 38 套零 GPL/LGPL 传染的 MIT 嵌入式 C++ 驱动库，支持 Arduino / STM32 / ESP32 / Pico / UNO R4 真板编译与 [Riglib 浏览器免安装在线电路仿真](https://www.riglib.com/)。👉 查看完整中文目录：[**README.zh-CN.md**](./README.zh-CN.md) · 配套 27 套单片机实战电路源码仓：[**`mcu-circuit-examples`**](https://github.com/riglib-dev/mcu-circuit-examples)。
 
 A collection of **38 lightweight, clean-room MIT-licensed Arduino-API-compatible C++ libraries** (~15,587 lines of C/C++), written independently from official chip datasheets and protocol specifications by [**Riglib**](https://www.riglib.com/en).
 
@@ -20,7 +22,7 @@ Every library compiles cleanly across **AVR, STM32, ESP32, RP2040 / RP2350, and 
 | Architecture | Platforms / Boards |
 | --- | --- |
 | **AVR (8-bit)** | Arduino Uno R3, Nano, Mega 2560, Leonardo, Micro, Pro Mini |
-| **ARM Cortex-M** | STM32 (Blue Pill F103C8, F103RC, Black Pill F411, F407), Arduino Uno R4 Minima (RA4M1), Raspberry Pi Pico / Pico 2 (RP2040 / RP2350) |
+| **ARM Cortex-M** | STM32 (Blue Pill F103C8, F103RC, Black Pill F411, F407, 480 MHz H743), Arduino Uno R4 Minima (RA4M1), Raspberry Pi Pico / Pico 2 (RP2040 / RP2350) |
 | **Xtensa & RISC-V** | ESP32, ESP32-S2, ESP32-S3, ESP32-C2, ESP32-C3, ESP32-C6, ESP32-H2 |
 
 See the full board compatibility guide on Riglib: [Supported Boards](https://www.riglib.com/en/docs/supported-boards) · [Built-in Libraries Docs](https://www.riglib.com/en/docs/built-in-libraries).
@@ -114,7 +116,7 @@ lib_extra_dirs = path/to/arduino-libraries/libraries
 ```
 
 ### Zero-Install Browser Simulation
-All 38 libraries are pre-installed in the [**Riglib Online Circuit Simulator**](https://www.riglib.com/en) — open any [component pinout page](https://www.riglib.com/en/components) or [community circuit](https://www.riglib.com/en/works) to compile and simulate real firmware alongside analog and digital circuits right in your browser or on iPad.
+All 38 libraries are pre-installed in the [**Riglib Online Circuit Simulator**](https://www.riglib.com/en) — open any [online simulator hub](https://www.riglib.com/en/simulators), [pinout & reference guide](https://www.riglib.com/en/reference), [component pinout page](https://www.riglib.com/en/components), or [community circuit](https://www.riglib.com/en/works) to compile and simulate real firmware alongside analog and digital circuits right in your browser or on iPad. Looking for complete multi-architecture firmware & circuit examples? See [**`riglib-dev/mcu-circuit-examples`**](https://github.com/riglib-dev/mcu-circuit-examples).
 
 ## Clean-Room Policy & Trademark Disclaimer
 

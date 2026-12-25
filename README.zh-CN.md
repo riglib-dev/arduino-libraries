@@ -3,7 +3,7 @@
 [English](./README.md) | 简体中文
 
 > [!NOTE]
-> **关于本仓库与 Riglib 完整平台的说明**：本仓库仅开源 **38 套 MIT 协议 Arduino API 兼容外设驱动库**，并不代表 Riglib 局限于 Arduino 生态或纯行为级仿真。[**Riglib 在线电路仿真平台**](https://www.riglib.com/)底层运行**自研稀疏 LU SPICE（MNA，默认容差对齐 `ngspice`）模拟求解器**与 **5 大 CPU 架构、30 款指令/寄存器级主板**（AVR、STM32/RP2040/RP2350/UNO R4/MSPM0/micro:bit ARM Cortex-M、ESP32/S2/S3/ESP8266 Xtensa、ESP32-C/H 与 CH32V RISC-V、STC89C52/STC8H 51 单片机），涵盖 **260+ 物理耦合器件**、四通道示波器、8 通道 10 协议逻辑分析仪，且**全部 5 大架构均经过 24 MHz 实板逻辑分析仪对齐校准（16 块物理芯片 / 271 项硅片用例**，覆盖 AVR、STM32、RP2040/RP2350、ESP32/S2/S3/C3/C6/H2 与 STC89C52RC）。详见 [仿真引擎架构与硬件校准白皮书](https://www.riglib.com/docs/simulation-engine-architecture) 与 [免费在线电子计算器](https://www.riglib.com/tools)。
+> **关于本仓库与 Riglib 完整平台的说明**：本仓库仅开源 **38 套 MIT 协议 Arduino API 兼容外设驱动库**，并不代表 Riglib 局限于 Arduino 生态或纯行为级仿真。[**Riglib 在线电路仿真平台**](https://www.riglib.com/)底层运行**自研稀疏 LU SPICE（MNA，默认容差对齐 `ngspice`）模拟求解器**与 **5 大 CPU 架构、31 款指令/寄存器级主板**（AVR、STM32 F1/F4 及 480 MHz STM32H743/RP2040/RP2350/UNO R4/MSPM0/micro:bit ARM Cortex-M、ESP32/S2/S3/ESP8266 Xtensa、ESP32-C/H 与 CH32V RISC-V、STC89C52/STC8H 51 单片机），涵盖 **390+ 物理耦合器件**、**600+ 公开可运行电路作品**、9 台台式仪器（四通道示波器、8 通道 10 协议逻辑分析仪、SG5000 浪涌源、DL3021 电子负载、DP831A 三路电源），且**全部 5 大架构均经过 24 MHz 实板逻辑分析仪对齐校准（25 块物理真板 / 429 项硅片用例）**。详见 [仿真引擎架构与硬件校准白皮书](https://www.riglib.com/docs/simulation-engine-architecture)、[15 大在线仿真专区](https://www.riglib.com/simulators)、[12 份电子交互速查手册](https://www.riglib.com/reference)、[18 款免费在线电子计算器](https://www.riglib.com/tools)，以及配套 27 套单片机实战源码仓 [**`mcu-circuit-examples`**](https://github.com/riglib-dev/mcu-circuit-examples)。
 
 本仓库开源了由 [**Riglib 在线电路仿真平台**](https://www.riglib.com/) 根据芯片官方 Datasheet 与公开协议标准独立编写的 **38 个轻量级、零 GPL/LGPL 传染、MIT 许可的 Arduino API 兼容 C++ 驱动库**（共约 15,587 行 C/C++ 代码）。
 
@@ -20,7 +20,7 @@
 | 架构 | 支持板卡 / 平台 |
 | --- | --- |
 | **AVR（8 位）** | Arduino Uno R3、Nano、Mega 2560、Leonardo、Micro、Pro Mini |
-| **ARM Cortex-M** | STM32（Blue Pill F103C8、F103RC、Black Pill F411、F407）、Arduino Uno R4 Minima（RA4M1）、Raspberry Pi Pico / Pico 2（RP2040 / RP2350） |
+| **ARM Cortex-M** | STM32（Blue Pill F103C8、F103RC、Black Pill F411、F407、480 MHz H743）、Arduino Uno R4 Minima（RA4M1）、Raspberry Pi Pico / Pico 2（RP2040 / RP2350） |
 | **Xtensa & RISC-V** | ESP32、ESP32-S2、ESP32-S3、ESP32-C2、ESP32-C3、ESP32-C6、ESP32-H2 |
 
 完整板卡与内置库说明见：[支持开发板列表](https://www.riglib.com/docs/supported-boards) · [内置库说明文档](https://www.riglib.com/docs/built-in-libraries)。
@@ -114,7 +114,7 @@ lib_extra_dirs = path/to/arduino-libraries/libraries
 ```
 
 ### 浏览器零安装在线仿真
-上述 38 个库均已预装在 [**Riglib 在线电路仿真器**](https://www.riglib.com/) 中。打开任意 [元器件引脚百科](https://www.riglib.com/components) 或 [公开电路作品](https://www.riglib.com/works)，即可在浏览器或 iPad 上直接运行代码与仿真电路。
+上述 38 个库均已预装在 [**Riglib 在线电路仿真器**](https://www.riglib.com/) 中。打开任意 [在线仿真专区](https://www.riglib.com/simulators)、[引脚与协议速查手册](https://www.riglib.com/reference)、[元器件引脚百科](https://www.riglib.com/components) 或 [公开电路作品](https://www.riglib.com/works)，即可在浏览器或 iPad 上直接运行代码与仿真电路。如需完整的 51 / STM32 / ESP32 / Arduino / Pico 实战工程源码与接线图，请同时收藏配套开源仓 [**`riglib-dev/mcu-circuit-examples`**](https://github.com/riglib-dev/mcu-circuit-examples)。
 
 ## 洁净室声明与商标说明
 
